@@ -1,0 +1,7 @@
+jax
+numpy
+scipy
+matplotlib
+botorch   # BO baselines only
+autodp    # validate_port.py only
+torch     # MNIST MLP and the BO baselines

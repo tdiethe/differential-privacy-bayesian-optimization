@@ -115,3 +115,6 @@ data/adult/a1a.test.p
 
 # pypi distributions
 dist/*
+
+# MNIST files for experiments/differentiable
+data/mnist/
